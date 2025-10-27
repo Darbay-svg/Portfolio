@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Cedrick</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#"><strong>Portfolio</strong></a>
+      </div>
+      <nav class="nav">
+        <a href="#projects">Projets</a>
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Darbay — Ingénierie & Sécurité des Systèmes</h1>
+          <p>Ingénieur informatique — Expert en Methodes Informatiques Appliquees A la Gestion Des Entreprises.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn primary">Voir mes projets</a>
+            <a href="#contact" class="btn outline">Me contacter</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="Images\Photos_Me.jpg" alt="Photo de cedrick bayard"
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="grid projects-grid">
+          <!-- Project 1 -->
+          <article class="card">
+            <img src="Images\Qbks Pos.jpg" alt="Qbks POS">
+            <div class="card-body">
+              <h3>Systeme de Gestion Offline</h3>
+              <p>Quickbooks point Of Sales</p>
+              <div class="tags">
+                <span>Gestion Stock</span>
+                <span>Facturation</span>
+                <span>Rapports</span>
+              </div>
+              <a class="btn small" href="#">Voir le projet</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card">
+            <img src="images/Online.jpg" alt="Qbks Entreprise">
+            <div class="card-body">
+              <h3>Systeme de Gestion Online</h3>
+              <p>Systeme de gestion Web divers</p>
+              <div class="tags">
+                <span>Controle sur Ordinateur</span>
+                <span>Controle sur Tablette</span>
+                <span>Controle sur Telephone</span>
+              </div>
+              <a class="btn small" href="#">Voir le projet</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card">
+            <img src="images/QBks entreprise.png" alt="Online Management Software">
+            <div class="card-body">
+              <h3>Logiciel de Gestion Comptable Offline</h3>
+              <p> Quickbooks entreprises</p>
+              <div class="tags">
+                <span>Journal de Regularisation</span>
+                <span>Grand Livre</span>
+                <span>Etats de resultats</span>
+              </div>
+              <a class="btn small" href="#">Voir le projet</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section light">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <h2>À propos</h2>
+            <p>Je suis Cedrick Bayard, Expert en Methodes Informatiques Appliquees A la Gestion Des Entreprises.. J’accompagne des entreprises dans la mise en place d’infrastructures fiables et conformes.</p>
+            <ul>
+              <li>Expérience : Depannage, Maintenance, HTML, CSS, Reseau</li>
+              <li>Interventions : Reparation,Gestion de projet Projet, formation, accompagnement réglementaire</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Coordonnées</h3>
+            <p><strong>Email :</strong> <a id="contact-email" href="mailto:cedrickbayard@gmail.com">Contacter Cedrick Bayard</a></p>
+            <p><strong>Localisation :</strong> Haiti</p>
+            <p><strong>Disponibilité :</strong>24/24 - 7/7</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Compétences</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>Quickbooks point Of Sales</h4>
+            <p> Gestion Stock,
+                Facturation,
+                Rapports</p>
+          </div>
+          <div class="skill">
+            <h4>Systeme de Gestion Online</h4>
+            <p>Controle sur Ordinateur, Controle sur Tablette, Controle sur Telephone.</p>
+          </div>
+          <div class="skill">
+            <h4>Logiciel de Gestion Comptable Offline</h4>
+            <p>Journal de Regularisation, Grand Livre, Etats Des resultats.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section light">
+      <div class="container">
+        <h2 class="section-title">Contactez-moi</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>N’hésitez pas à me contacter pour toute question ou collaboration.</p>
+            <p><strong>Email :</strong> <a href="mailto:cedrickbayard@gmail.com">Contacter Cedrick Bayard</a></p>
+            <p><strong>Localisation :</strong> Haiti</p>
+            <p><strong>Disponibilité :</strong> 24/24 - 7/7 </p>
+          </div>
+
+          <form id="contactForm" class="contact-form" onsubmit="return handleForm(event)">
+            <label>Nom complet <input type="text" id="name" required></label>
+            <label>Adresse email <input type="email" id="email" required></label>
+            <label>Sujet <input type="text" id="subject"></label>
+            <label>Message <textarea id="message" rows="6" required></textarea></label>
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Envoyer le message</button>
+              <button type="button" class="btn outline" onclick="copyEmail()">Copier email</button>
+            </div>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Cedrick — Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
